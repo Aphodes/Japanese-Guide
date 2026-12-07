@@ -177,6 +177,8 @@ While some people may find graded readers boring, they are a good stepping stone
    
 [https://tadoku.org/japanese/free-books/](https://tadoku.org/japanese/free-books/ "https://tadoku.org/japanese/free-books/") 
 
+[https://jlptread.com/articles](https://jlptread.com/articles "https://jlptread.com/articles") (JLPT N5–N1 graded reading stories with furigana toggle, audio, and tap-to-lookup dictionary) 
+
  [https://www.nhk.or.jp/school/kokugo/ohanashi/](https://www.nhk.or.jp/school/kokugo/ohanashi/ "https://www.nhk.or.jp/school/kokugo/ohanashi/") 
  
   [https://www.nhk.or.jp/school/kokugo/classic/](https://www.nhk.or.jp/school/kokugo/classic/ "https://www.nhk.or.jp/school/kokugo/classic/") 
